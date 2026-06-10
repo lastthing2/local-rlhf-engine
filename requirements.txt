@@ -1,0 +1,7 @@
+google-adk
+fastapi
+uvicorn
+pydantic
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp
